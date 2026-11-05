@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <h1>Page 2</h1>
+    <ul>
+        <li><a href="page1.html#Page1Section1" target="_blank">Section 1</a></li>
+        <li><a href="page1.html#Page1Section2" target="_blank">Section 2</a></li>
+        <li><a href="page1.html#Page1Section3" target="_blank">Section 3</a></li>
+        <li><a href="#Page2Section1">Go to Page 2 Section 1</a></li>
+    </ul>
+    <h2 id="Page2Section1">Section 1</h2>
+    <p>This is the first section of Page 2.</p>
+    <form action="">
+        <table>
+            <tr>
+                <td><label for="first-name">First Name:</label></td>
+                <td><input type="text" name="first_name" id="first-name" placeholder="Juan" required/></td>
+            </tr>
+            <tr>
+                <td><label for="last-name">Last Name:</label></td>
+                <td><input type="text" name="last_name" id="last-name" placeholder="Dela Cruz" required/></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email:</label></td>
+                <td><input type="email" name="email" id="email" placeholder="something@someone.com" required></td>
+            </tr>
+            <tr>
+                <td><label for="age">Age:</label></td>
+                <td><input type="number" name="age" id="age" min="0" max="99" placeholder="0-99" required></td>
+            </tr>
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" name="gender" id="male" value="male" >
+                    <label for="male">Male</label>
+
+                    <input type="radio" name="gender" id="female" value="female">
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+        </table>
+        <label for="interests">Interests:</label>
+        <input type="checkbox" name="interests" id="music" value="music">
+        <label for="music">Music</label>
+
+        <input type="checkbox" name="interests" id="sports" value="sports">
+        <label for="sports">Sports</label>
+
+        <input type="checkbox" name="interests" id="movies" value="movies">
+        <label for="movies">Movies</label>
+
+        <br>
+        <label for="message">Message:</label>
+        <br>
+        <textarea name="message" id="message"></textarea>
+        <br>
+        <label for="country">Country</label>
+        <select name="country" id="country">
+            <option value="placeholder">----------</option>
+            <option value="Philippines">Philippines</option>
+            <option value="USA">USA</option>
+            <option value="Japan">Japan</option>
+            <option value="South Korea">South Korea</option>
+            <option value="Russia">Russia</option>
+        </select>
+        <br>
+        <input type="submit" value="Submit">
+    </form>
+    <br>
+</body>
+<footer>
+    Footer of Page 1
+</footer>
+</html>

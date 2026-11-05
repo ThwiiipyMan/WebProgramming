@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="" method="post">
+      <fieldset>
+        <legend>Personal Information</legend>
+        <label for="first-name">First Name:</label>
+        <input type="text" name="first_name" id="first-name" placeholder="Juan" required/>
+        <br>
+        <label for="last-name">Last Name:</label>
+        <input type="text" name="last_name" id="last-name" placeholder="Dela Cruz" required/>
+        <br>
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" placeholder="8 or more characters long" required>
+        <br>
+        <label for="age">Age</label>
+        <input type="number" name="age" id="age" min="0" max="99" placeholder="0-99" required>
+        <br>
+        <label for="bday">Birthday:</label>
+        <input type="date" name="bday" id="bday" required>
+        <br>
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" placeholder="something@someone.com" required>
+        <br>
+        <label for="comment">Comment</label>
+        <textarea name="comment" id="comment" rows="5" cols="10" placeholder="Something on your mind" required></textarea>
+      </fieldset>
+      <br>
+      <fieldset>
+        <legend>Preferences</legend>
+            <p>Please select your favorite music genre:</p>
+            <input type="radio" name="music" id="rock" value="rock" >
+            <label for="rock">Rock</label>
+
+            <input type="radio" name="music" id="pop" value="pop">
+            <label for="pop">Pop</label>
+
+            <input type="radio" name="music" id="jazz" value="jazz">
+            <label for="jazz">Jazz</label>
+
+            <p>Please select your favorite food :</p>
+            <input type="checkbox" name="food" id="ramen" value="ramen">
+            <label for="ramen">Ramen</label>
+
+            <input type="checkbox" name="food" id="sushi" value="sushi">
+            <label for="sushi">Sushi</label>
+
+            <input type="checkbox" name="food" id="curry" value="curry">
+            <label for="curry">Curry</label>
+
+            <br>
+            <label for="device">What is your device?</label>
+            <select name="device" id="device">
+                <option value="placeholder">Select Device</option>
+                <option value="macbook">MacBook</option>
+                <option value="iphone">IPhone</option>
+                <option value="ipad">IPad</option>
+            </select>
+            <br>
+
+            <input type="file" name="file" id="file">
+      </fieldset>
+
+      <br>
+
+      <input type="reset" value="Reset">
+      <input type="submit" value="Submit">
+      <button>Submit</button>
+    </form>
+  </body>
+</html>
